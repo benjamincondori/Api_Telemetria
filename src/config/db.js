@@ -11,6 +11,7 @@ export const sequelize = new Sequelize(
     host: process.env.DB_HOST,
     dialect: "postgres", // o 'mysql'
     logging: false,
+    timezone: "-04:00", 
     dialectOptions: process.env.NODE_ENV === 'production' 
       ? {
           ssl: {
